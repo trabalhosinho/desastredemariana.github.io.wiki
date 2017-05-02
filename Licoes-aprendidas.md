@@ -1,2 +1,0 @@
-Aprendemos que devemos ter mais organizacao e definir as tarefas com antecedencia para nao gerar a confusao no final do prazo de entrega. 
-Aprendemos também que devemos entrar em contato o quanto antes para evitar problemas em codigos salvos que possam ser perdidos.
