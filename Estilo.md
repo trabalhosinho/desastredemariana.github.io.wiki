@@ -6,10 +6,10 @@
 <br>
 <p> Usamos: </p>
 <ul>
-<li>Padding- left/right/bottom/top para criar um espaco a esquerda/direita/embaixo/em cima , respectivamente. </li>
-<li>margin para criar um espaco ao redor de todo o referido. </li>
+<li>Padding- left/right/bottom/top para criar um espaço a esquerda/direita/embaixo/em cima , respectivamente. </li>
+<li>margin para criar um espaço ao redor de todo o referido. </li>
 <li>background-image para especificar a imagem de fundo. </li>
-<li>float para especificar a direcao em que o referido deve aparecer. </li>
+<li>float para especificar a direção em que o referido deve aparecer. </li>
 <li>font para mudar a fonte de escrita. </li>
 <li>border para definir a borda da tabela. </li>
 <li>color para definir a cor do referido. </li>
